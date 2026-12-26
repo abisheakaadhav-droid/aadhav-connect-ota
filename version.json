@@ -1,7 +1,7 @@
 {
   "device": "AADHAV_CONNECT",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "firmware_url": "https://github.com/abisheakaadhav-droid/aadhav-connect-ota/releases/latest/download/firmware.bin",
-  "sha256": "c02132b9b296b99e1bf040d1d20986ceeca6cd818fd8dfc7663623d7fceae9ec",
+  "sha256": "0ff3209cae4ec868cfe3d4211608588e83ef68e3d8b317555ff882488200e6d8",
   "update_available": true
 }
